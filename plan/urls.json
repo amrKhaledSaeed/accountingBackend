@@ -1,0 +1,15 @@
+{
+    "urls"{
+        "1-figma": "https://www.figma.com/design/CRx145qWOibRNqRSQF69u6/Port-Pro-ERP?node-id=10-147&p=f&t=2O4d5XnycTcahz4R-0",
+        "2-figma with story": "https://www.figma.com/design/CRx145qWOibRNqRSQF69u6/Port-Pro-ERP?node-id=646-73673&p=f&t=PePLlxaSf2WKI0IW-0",
+        "3-back": "https://jubilant-cloud-wkmroaux1tdx.on-vapor.com",
+        "4-app": "https://accounting.portpro.sa/"
+    },
+    "figma comments": {
+        "1- in accounting page1": {},
+    },
+    "examble accounting system"{
+        "url": "http://95.216.193.252:35",
+        "userName": "mostafa",
+        "password": "1234567"
+    }
